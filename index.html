@@ -475,9 +475,13 @@ target="_blank">https://www.swpc.noaa.gov/products/solar-cycle-progression</a>
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("introduction");
-    const AnalysisCount = displayWordCount("Analysis_InText");
+    const solarCount = displayWordCount("solar");
+    const dragCount = displayWordCount("drag");
+    const solutionsCount = displayWordCount("solutions");
+    const starlinkCount = displayWordCount("starlink");
+    const conclusionCount = displayWordCount("conclusion");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount = IntroductionCount + solarCount + dragCount + solutionsCount + starlinkCount + conclusionsCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
