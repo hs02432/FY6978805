@@ -125,20 +125,40 @@
     align-items: center;
 }
 
+.starlink-image {
+    width: 55%;
+}
+
 .starlink-section img {
-    width: 60%;
-    height: 500px;
+    width: 100%;
+    height: 450px;
     object-fit: cover;
     border-radius: 10px;
 }
+
+.starlink-text {
+    width: 45%;
+}
+
 .starlink-text p {
     font-size: 18px;
-    line-height: 1.7;
+    line-height: 1.6;
     margin-bottom: 20px;
 }
 
-.starlink-text {
-    width: 50%;
+@media (max-width: 800px) {
+    .starlink-section {
+        display: block;
+    }
+
+    .starlink-image,
+    .starlink-text {
+        width: 100%;
+    }
+
+    .starlink-section img {
+        height: 300px;
+    }
 }
       
     </style>
