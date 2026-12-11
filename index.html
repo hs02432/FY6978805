@@ -57,6 +57,52 @@
         th {
             background-color: #dcecf5;
         }
+
+      .article-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 30px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.article-text {
+    flex: 1;
+}
+
+.article-text h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.article-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.article-image {
+    flex: 1;
+}
+
+.article-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .article-section {
+        flex-direction: column;
+    }
+
+    .article-image {
+        width: 100%;
+    }
+}
     </style>
     <img src = "https://cdn.freebiesupply.com/logos/large/2x/university-of-surrey-logo-png-transparent.png">
     <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
