@@ -631,14 +631,14 @@ target="_blank">https://space.blog.gov.uk/2022/02/09/recently-launched-starlink-
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
-    const IntroductionCount = displayWordCount("introduction");
+    const introductionCount = displayWordCount("introduction");
     const solarCount = displayWordCount("solar");
     const dragCount = displayWordCount("drag");
     const solutionsCount = displayWordCount("solutions");
     const starlinkCount = displayWordCount("starlink");
     const conclusionCount = displayWordCount("conclusion");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + solarCount + dragCount + solutionsCount + starlinkCount + conclusionsCount;
+    const totalWordCount = introductionCount + solarCount + dragCount + solutionsCount + starlinkCount + conclusionCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
