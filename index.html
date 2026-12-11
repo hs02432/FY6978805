@@ -460,7 +460,7 @@ and atmospheric conditions.
 
 </div>
 
-  <div class="content" id="introduction">
+  <div class="content" id="conclusion">
 
 <section class="article-section">
     <div class="article-text">
@@ -621,35 +621,45 @@ target="_blank">https://space.blog.gov.uk/2022/02/09/recently-launched-starlink-
   <!-- //////////////////////////////////////////////////////////////////////////////// -->
 <!-- Placeholder for total word count -->
 <p id="totalWordCount"></p>
-<hr>
+
 <script>
-  // Function to calculate and display word count for a specified section
-  function displayWordCount(sectionId, outputId) {
-    // Get the text content from the specified section
-    const text = document.getElementById(sectionId).textContent;
-    // Split text into words based on spaces and filter out any empty strings
-    const wordArray = text.trim().split(/\s+/);
-    // Count the words
-    const wordCount = wordArray.length;
-    // Return the word count for summing purposes
-    return wordCount;
-  }
-  // Function to calculate and display total word count from selected sections
-  function displayTotalWordCount() {
-    // Calculate word count for each section and accumulate the total
-    const introductionCount = displayWordCount("introduction");
-    const solarCount = displayWordCount("solar");
-    const dragCount = displayWordCount("drag");
-    const solutionsCount = displayWordCount("solutions");
-    const starlinkCount = displayWordCount("starlink");
-    const conclusionCount = displayWordCount("conclusion");
-    // Calculate the sum of all selected sections
-    const totalWordCount = introductionCount + solarCount + dragCount + solutionsCount + starlinkCount + conclusionCount;
-    // Display the total word count
-    document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
-  }
-  // Run the function for specific sections and display total count when the page loads
-  window.onload = displayTotalWordCount;
+
+    // Function to count the words in a section
+    function displayWordCount(sectionId) {
+
+        // Get the text from the section
+        const text = document.getElementById(sectionId).textContent;
+
+        // Split the text into individual words
+        const wordArray = text.trim().split(/\s+/);
+
+        // Return the number of words
+        return wordArray.length;
+    }
+
+    // Function to calculate the total word count
+    function displayTotalWordCount() {
+
+        // Count the words in each section
+        const introductionCount = displayWordCount("introduction");
+        const solarCount = displayWordCount("solar");
+        const dragCount = displayWordCount("drag");
+        const solutionsCount = displayWordCount("solutions");
+        const starlinkCount = displayWordCount("starlink");
+        const conclusionCount = displayWordCount("conclusion");
+
+        // Add all the word counts together
+        const totalWordCount = introductionCount + solarCount +
+        dragCount + solutionsCount + starlinkCount + conclusionCount;
+
+        // Display the total word count
+        document.getElementById("totalWordCount").innerText =
+        "Total word count: " + totalWordCount;
+    }
+
+    // Run the function when the page loads
+    window.addEventListener("load", displayTotalWordCount);
+
 </script>
   
 </body>
